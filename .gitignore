@@ -11,6 +11,7 @@
 gadm/
 ne_*/
 HydroRIVERS_*/
+histbasemaps/
 
 # Renders and reference images
 *.png
